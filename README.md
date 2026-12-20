@@ -7,7 +7,7 @@
 </p>
 
 <h3 align="center">
-  3rd-year IT Student at Vietnam-Korea University (VKU) 🎓
+  Final year IT Student at Vietnam-Korea University (VKU) 🎓
 </h3>
 
 <p align="center">
@@ -65,7 +65,7 @@ I am a Backend|Fullstack future development deeply passionate about designing **
   - **Real-time Operations:** Built STOMP WebSocket and SockJS flows to synchronize new orders and status changes across customer, kitchen, and management interfaces.
   - **Security & Data Integrity:** Implemented JWT authentication, HTTP-only refresh cookies, role-based access control, PostgreSQL persistence, and Flyway migrations.
   - **Platform Integrations:** Integrated Redis caching, PayOS payments, Cloudinary image storage, Gemini AI recommendations, SMTP, and Prometheus metrics.
-- **Tech Stack:** `Java 21` `Spring Boot` `PostgreSQL` `Redis` `WebSocket` `JWT` `React` `Docker`
+- **Tech Stack:** `Java 25` `Spring Boot` `PostgreSQL` `Redis` `WebSocket` `JWT` `React` `Docker`
 
 <details>
 <summary>🔍 <b>View System Architecture (Real-time Flow)</b></summary>
@@ -156,7 +156,7 @@ sequenceDiagram
 I am looking for a **Backend|Fullstack internship** opportunity to contribute to a real-world system and learn from senior engineers.
 
 📧 wuchuy05.dev@gmail.com </br>
-Available from: [June 2026]
+Available from: [Dec 2026]
 
 ---
 
